@@ -1,0 +1,19 @@
+{
+  "profileId": "ford-focus-2008-1.6-automatic",
+  "make": "Ford",
+  "model": "Focus",
+  "modelYear": 2008,
+  "engineDisplacementLitres": 1.6,
+  "transmission": "automatic",
+  "market": null,
+  "trim": null,
+  "engineCode": null,
+  "vin": null,
+  "factoryDataStatus": "vehicle-specific verification required",
+  "notes": [
+    "The user confirmed model year 2008, 1.6 L engine and automatic transmission.",
+    "Do not assume Sigma, Ti-VCT, Duratec variant, market specification, trim, or keyless-entry configuration without evidence.",
+    "Do not reuse manual-transmission starter or wiring diagrams for this automatic vehicle.",
+    "Populate VIN-derived and factory-specific fields only after explicit verification."
+  ]
+}
