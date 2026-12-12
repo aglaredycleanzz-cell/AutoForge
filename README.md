@@ -6,7 +6,7 @@ An Arabic-first native Android workshop foundation, currently configured around 
 
 - Native Android application written in Java.
 - Right-to-left Arabic interface with a dark workshop identity.
-- Vehicle profile: Ford Focus Sedan 2008, 1.6L automatic, with the owner-provided VIN.
+- Vehicle profile: Ford Focus Sedan 2008, 1.6L automatic. Full VIN is intentionally excluded from public source.
 - Guided dashboard-warning notes, including the photographed "Transmission malfunction" message.
 - Safety-first triage notes: engine oil-pressure warning, severe transmission symptoms, and the need to preserve diagnostic trouble codes.
 - Offline maintenance log stored locally on the device using Android SharedPreferences.
