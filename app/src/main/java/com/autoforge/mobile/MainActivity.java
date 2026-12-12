@@ -58,7 +58,7 @@ public class MainActivity extends Activity {
         gap(vehicle, 4);
         vehicle.addView(text("1.6L  •  أوتوماتيك", 14, MUTED, false));
         gap(vehicle, 10);
-        vehicle.addView(text("رقم الهيكل: WF0FD95L58LK16570", 12, MUTED, false));
+        vehicle.addView(text("رقم الهيكل: غير مضمن في المصدر العام", 12, MUTED, false));
         gap(vehicle, 12);
         Button profile = button("عرض ملف السيارة");
         profile.setOnClickListener(v -> showVehicle());
@@ -94,7 +94,7 @@ public class MainActivity extends Activity {
         addInfoCard("سنة الصنع", "2008");
         addInfoCard("المحرك", "1.6 لتر");
         addInfoCard("ناقل الحركة", "أوتوماتيكي — حسب بيانات المالك");
-        addInfoCard("رقم الهيكل (VIN)", "WF0FD95L58LK16570");
+        addInfoCard("رقم الهيكل (VIN)", "لم يُضمّن في التطبيق المنشور حفاظاً على الخصوصية.");
         addSection("نطاق المطابقة",
                 "هذا الملف يحدد السيارة المستهدفة، لكنه لا يثبت أن كل مخطط أو رقم قطعة في التطبيق مطابق لرقم الهيكل أو سوق السيارة. يلزم التحقق من كتالوج Ford ورقم الجزء قبل الشراء أو الفك.");
         addSection("معلومة مهمة",
